@@ -7,11 +7,15 @@ Welcome to the udemy-coursework wiki!
 
 # First
 
-# heading 1
 ## heading 2
 ### heading 3
 ##### how many headings? this is 5
 ### heading 3.2
+
+| Column | Column |
+--- | ---
+| 1 | 2 |
+| 3 | 4 |
 
 # Second
 email me: [dummyemail@gmail.com](mailto:dummyemail@gmail.com)
