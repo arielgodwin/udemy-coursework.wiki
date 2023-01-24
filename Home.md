@@ -7,4 +7,4 @@ Welcome to the udemy-coursework wiki!
 
 ##### how many headings? this is 5
 
-email me: [arielrosegodwin@gmail.com](mailto:arielrosegodwin@gmail.com)
+email me: [dummyemail@gmail.com](mailto:dummyemail@gmail.com)
